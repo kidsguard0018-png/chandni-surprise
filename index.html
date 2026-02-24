@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Chandni ❤️</title>
+<style>
+body{
+  margin:0;
+  padding:0;
+  height:100vh;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background: radial-gradient(circle at top, #3b0000, #000);
+  font-family: Arial, sans-serif;
+  color:white;
+}
+.container{
+  position:relative;
+  z-index:2;
+  max-width:90%;
+}
+h1{
+  font-size:35px;
+  color:#ff4d6d;
+}
+p{
+  font-size:18px;
+  line-height:1.6;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>🌹 Chandni 🌹</h1>
+<p>
+Tum meri zindagi ka sabse khoobsurat hissa ho 💖<br>
+Yeh surprise sirf tumhare liye hai 🌹
+</p>
+</div>
+
+<script>
+function createRose(){
+  const rose=document.createElement("div");
+  rose.innerHTML="🌹";
+  rose.style.position="fixed";
+  rose.style.top="-50px";
+  rose.style.left=Math.random()*window.innerWidth+"px";
+  rose.style.fontSize=(20+Math.random()*30)+"px";
+  rose.style.transition="transform 6s linear, opacity 6s linear";
+  rose.style.pointerEvents="none";
+  document.body.appendChild(rose);
+  setTimeout(()=>{
+    rose.style.transform="translateY("+window.innerHeight+"px)";
+    rose.style.opacity="0";
+  },50);
+  setTimeout(()=>{rose.remove();},6000);
+}
+setInterval(createRose,400);
+</script>
+
+</body>
+</html>
